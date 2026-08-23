@@ -32,6 +32,28 @@ Eight supervised machine learning models were evaluated:
 
 - No single optimization technique improved every dataset, highlighting the importance of robustness testing before clinical deployment.
 
+- ## Results & Visualizations
+
+### Dataset 1 — Feature Importance
+Random Forest identified blood sugar and systolic blood pressure as the most influential predictors.
+
+![Dataset 1 Feature Importance](results/dataset1_feature_importance.png)
+
+### Dataset 1 — Model Performance
+Random Forest achieved the strongest overall performance, with approximately 84.7% accuracy and a 0.951 AUC-ROC.
+
+![Dataset 1 Model Performance](results/dataset1_model_performance.png)
+
+### Dataset 2 — Label Noise Experiment
+Model performance under the introduced label-noise condition.
+
+![Dataset 2 Label Noise Results](results/dataset2_label_noise_results.png)
+
+### Dataset 3 — Ensemble Model
+The soft-voting ensemble achieved approximately 73.3% accuracy and a 0.735 F1-score.
+
+![Dataset 3 Ensemble Results](results/dataset3_ensemble_results.png)
+
 ## Methodology
 
 The project follows a complete machine learning workflow:
