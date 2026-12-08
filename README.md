@@ -2,6 +2,14 @@
 
 Machine learning project for early preeclampsia risk prediction using three independent maternal-health datasets and robustness testing under realistic data challenges.
 
+🎤 **Presented at the 23rd Learning and Technology International Conference (Effat University, 2026)**
+
+> **Random Forest: 84.7% accuracy · 0.848 F1 · 0.951 AUC.** 8 models, 3 datasets, stress-tested under class imbalance, label noise and feature drift.
+
+📄 [Research paper](docs/preeclampsia_ml_report.pdf) · 🖼️ [Conference poster](docs/conference_poster.png) · 📊 [Presentation](docs/preeclampsia_presentation.pdf) · 📓 [Notebook](notebooks/preeclampsia_ml_analysis.ipynb)
+
+This project led to my senior capstone, [BADIRA](https://github.com/JudyAlimam/Badira-AI), which adapts the modelling to each dataset's profile.
+
 ## Project Overview
 
 This project evaluates machine learning models for early preeclampsia prediction across three maternal-health datasets. The study compares model performance under standard and adversarial conditions, including class imbalance, label noise, and feature distribution drift.
@@ -32,7 +40,7 @@ Eight supervised machine learning models were evaluated:
 
 - No single optimization technique improved every dataset, highlighting the importance of robustness testing before clinical deployment.
 
-- ## Results & Visualizations
+## Results & Visualizations
 
 ### Dataset 1 — Feature Importance
 Random Forest identified blood sugar and systolic blood pressure as the most influential predictors.
@@ -106,6 +114,7 @@ The `docs/` folder contains:
 
 - Full project research paper
 - Conference poster
+- Project presentation
 
 ## Authors
 
